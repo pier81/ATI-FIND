@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabellone Voli Atifind</title>
+    <style>
+        body { background-color: #1a1a1a; color: #ffeb3b; font-family: 'Courier New', Courier, monospace; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th { background-color: #333; padding: 15px; text-align: left; }
+        td { padding: 15px; border-bottom: 1px solid #444; }
+        /* Alternanza colori righe */
+        tr:nth-child(even) { background-color: #262626; }
+        .status-landed { color: #4caf50; }
+        .status-not-landed { color: #f44336; }
+    </style>
+</head>
+<body>
+
+    <h1>Tabellone Voli</h1>
+    <table id="tabellone">
+        <thead>
+            <tr>
+                <th>Volo</th>
+                <th>Assegnatario</th>
+                <th>A/M Type</th>
+                <th>Stato</th>
+            </tr>
+        </thead>
+        <tbody id="corpo-tabella">
+            </tbody>
+    </table>
+
+</body>
+</html>
